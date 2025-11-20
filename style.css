@@ -1,0 +1,211 @@
+#contact {
+  padding: 40px;
+  text-align: center;
+}
+
+.contact-form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.contact-form button {
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background: #4a76fd;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #355edc;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #111;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #4a76fd;
+  text-shadow: 0 0 8px #4a76fd, 0 0 15px #4a76fd;
+}
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #4a76fd;
+}
+
+/* Global section styling */
+section {
+  padding: 60px 80px;
+  max-width: 900px;
+  margin: auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Section Titles */
+section h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #4a76fd;
+  position: relative;
+}
+
+/* Underline style for titles */
+section h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #4a76fd;
+  margin-top: 5px;
+  border-radius: 3px;
+}
+
+/* About paragraph */
+#about p, 
+#project p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #333;
+  margin-top: 10px;
+}
+
+/* Highlight name */
+#about b {
+  color: #4a76fd;
+  font-weight: 700;
+}
+
+/* Project image styling */
+#project img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin-top: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: 0.3s ease;
+}
+
+/* Hover effect on project image */
+#project img:hover {
+  transform: scale(1.02);
+}
+
+/* Horizontal line style */
+hr {
+  border: none;
+  height: 1px;
+  background: #ddd;
+  margin: 40px auto;
+  width: 80%;
+}
+
+/* Footer overall styling */
+footer {
+  background: #111;
+  color: #fff;
+  padding: 60px 20px 30px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Contact section inside footer */
+footer #contact h2 {
+  font-size: 28px;
+  color: #4a76fd;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+footer #contact h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #4a76fd;
+  display: block;
+  margin: 6px auto 0;
+  border-radius: 3px;
+}
+
+/* Contact form styling */
+footer .contact-form {
+  max-width: 450px;
+  margin: 20px auto 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  transition: 0.3s ease;
+}
+
+/* Lift effect on hover */
+footer .contact-form:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.6);
+}
+
+/* Inputs and textarea */
+footer .contact-form input,
+footer .contact-form textarea {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #222;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+/* Focus effect */
+footer .contact-form input:focus,
+footer .contact-form textarea:focus {
+  border-color: #4a76fd;
+  box-shadow
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #4a76fd, #9a4dfd); /* blue-purple gradient */
+  color: #fff;
+}
